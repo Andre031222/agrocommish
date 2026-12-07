@@ -6,6 +6,7 @@
 
 ### Plug-and-play commissioning of ESP32 agricultural sensor nodes, from bare board to cloud
 
+[![SoftwareX](https://img.shields.io/badge/SoftwareX-10.1016%2Fj.softx.2026.103305-1d4ed8?style=flat-square&labelColor=0b1220)](https://doi.org/10.1016/j.softx.2026.103305)
 [![Release](https://img.shields.io/badge/release-1.2.1-2E7D32?style=flat-square&labelColor=0b1220&logo=github&logoColor=white)](https://github.com/Andre031222/agrocommish/releases/latest)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20655609-2E7D32?style=flat-square&labelColor=0b1220)](https://doi.org/10.5281/zenodo.20655609)
 [![License](https://img.shields.io/badge/license-MIT-2E7D32?style=flat-square&labelColor=0b1220)](LICENSE)
@@ -18,6 +19,9 @@
 <img src="https://img.shields.io/badge/ESP32-Arduino_3.3-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino-ESP32">
 
 </div>
+
+> [!IMPORTANT]
+> **Published in SoftwareX (2026).** The article describing AgroCommish v1.2.1, *A Plug-and-Play Desktop Tool for End-to-End Manufacturing and Commissioning of ESP32-Based Agricultural IoT Sensor Nodes*, is available at [doi:10.1016/j.softx.2026.103305](https://doi.org/10.1016/j.softx.2026.103305). Please cite it when you use the tool.
 
 > [!NOTE]
 > **Español** — La documentación en español está en [`docs/README.es.md`](docs/README.es.md). La interfaz cambia entre español e inglés sin reiniciar.
@@ -183,14 +187,30 @@ The Windows executable is built with `pyinstaller AgroCommish.spec`; the release
 
 ## Citation
 
+If you use AgroCommish, please cite the article:
+
+```bibtex
+@article{agrocommish2026,
+  author  = {Vilca-Solorzano, Richar Andre and Yana-Yucra, Dina Maribel and
+             Quispe-Vargas, Renato and Iba{\~n}ez-Quispe, Vladimiro and
+             Torres-Cruz, Fred},
+  title   = {A Plug-and-Play Desktop Tool for End-to-End Manufacturing and
+             Commissioning of ESP32-Based Agricultural IoT Sensor Nodes},
+  journal = {SoftwareX},
+  year    = {2026},
+  pages   = {103305},
+  doi     = {10.1016/j.softx.2026.103305}
+}
+```
+
+To refer to the code itself, cite the software archive. The article describes version 1.2.1 ([doi:10.5281/zenodo.24139256](https://doi.org/10.5281/zenodo.24139256)); the concept DOI below always resolves to the latest version.
+
 ```bibtex
 @software{agrocommish,
   author  = {Vilca-Solorzano, Richar Andre and Yana-Yucra, Dina Maribel and
              Quispe-Vargas, Renato and Iba{\~n}ez-Quispe, Vladimiro and
              Torres-Cruz, Fred},
-  title   = {AgroCommish: A Plug-and-Play Desktop Tool for End-to-End
-             Manufacturing and Commissioning of ESP32-Based Agricultural
-             IoT Sensor Nodes},
+  title   = {AgroCommish: A Plug-and-Play Desktop Tool for End-to-End Manufacturing and Commissioning of ESP32-Based Agricultural IoT Sensor Nodes},
   year    = {2026},
   version = {1.2.1},
   doi     = {10.5281/zenodo.20655609},
@@ -198,7 +218,7 @@ The Windows executable is built with `pyinstaller AgroCommish.spec`; the release
 }
 ```
 
-The DOI above always resolves to the latest version; [`CITATION.cff`](CITATION.cff) feeds GitHub's *Cite this repository* button.
+[`CITATION.cff`](CITATION.cff) feeds GitHub's *Cite this repository* button.
 
 ## License and third-party assets
 

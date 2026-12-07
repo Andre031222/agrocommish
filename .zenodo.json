@@ -41,13 +41,19 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.1016/j.softx.2026.103305",
+      "relation": "isDescribedBy",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
       "identifier": "https://github.com/Andre031222/agrocommish",
       "relation": "isSupplementTo",
       "scheme": "url"
     },
     {
       "identifier": "10.1016/j.softx.2026.103037",
-      "relation": "isSupplementTo",
+      "relation": "references",
       "scheme": "doi"
     }
   ]

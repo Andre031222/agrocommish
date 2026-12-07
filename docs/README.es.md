@@ -8,6 +8,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> **Publicado en SoftwareX (2026).** El artículo que describe AgroCommish v1.2.1 está en [doi:10.1016/j.softx.2026.103305](https://doi.org/10.1016/j.softx.2026.103305). Cítalo si usas la herramienta.
+
 AgroCommish es un asistente de escritorio que lleva una placa ESP32 desde cero hasta un nodo de sensores grabado, configurado, probado y registrado en la nube. El técnico conecta la placa y sigue cinco pasos: la herramienta detecta el puente USB, graba el firmware, encuentra los pines donde están cableados los sensores, envía la red WiFi y el servidor, comprueba cada lectura y entrega el nodo a la plataforma. No hace falta terminal, scripts ni tablas de pines.
 
 <picture>

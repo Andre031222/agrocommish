@@ -1,5 +1,5 @@
 cff-version: 1.2.1
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite the article in preferred-citation. To refer to a specific code version, cite the software DOI."
 title: "AgroCommish: A Plug-and-Play Desktop Tool for End-to-End Manufacturing and Commissioning of ESP32-Based Agricultural IoT Sensor Nodes"
 type: software
 version: 1.2.1
@@ -7,6 +7,16 @@ date-released: 2026-11-11
 license: MIT
 repository-code: "https://github.com/Andre031222/agrocommish"
 doi: "10.5281/zenodo.20655609"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20655609"
+    description: "Concept DOI of the software (always the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24139256"
+    description: "Zenodo archive of v1.2.1, the version described in the article"
+  - type: doi
+    value: "10.1016/j.softx.2026.103305"
+    description: "SoftwareX article describing AgroCommish v1.2.1"
 authors:
   - family-names: "Vilca-Solorzano"
     given-names: "Richar Andre"
@@ -35,3 +45,34 @@ keywords:
   - agricultural sensors
   - firmware flashing
   - device provisioning
+  - pin discovery
+preferred-citation:
+  type: article
+  title: "A Plug-and-Play Desktop Tool for End-to-End Manufacturing and Commissioning of ESP32-Based Agricultural IoT Sensor Nodes"
+  journal: "SoftwareX"
+  year: 2026
+  start: 103305
+  doi: "10.1016/j.softx.2026.103305"
+  url: "https://doi.org/10.1016/j.softx.2026.103305"
+  authors:
+    - family-names: "Vilca-Solorzano"
+      given-names: "Richar Andre"
+      email: "andrevilcasolorzano@gmail.com"
+      orcid: "https://orcid.org/0009-0003-2385-5263"
+      affiliation: "Universidad Nacional del Altiplano, Puno, Peru"
+    - family-names: "Yana-Yucra"
+      given-names: "Dina Maribel"
+      orcid: "https://orcid.org/0009-0003-6218-2735"
+      affiliation: "Universidad Nacional del Altiplano, Puno, Peru"
+    - family-names: "Quispe-Vargas"
+      given-names: "Renato"
+      orcid: "https://orcid.org/0009-0005-2367-7852"
+      affiliation: "Universidad Nacional del Altiplano, Puno, Peru"
+    - family-names: "Ibañez-Quispe"
+      given-names: "Vladimiro"
+      orcid: "https://orcid.org/0000-0002-0277-4945"
+      affiliation: "Universidad Nacional del Altiplano, Puno, Peru"
+    - family-names: "Torres-Cruz"
+      given-names: "Fred"
+      orcid: "https://orcid.org/0000-0003-0834-6834"
+      affiliation: "Universidad Nacional del Altiplano, Puno, Peru"
